@@ -10,7 +10,7 @@ Beast ist eines meiner frühen Softwareprojekte. Ich habe es vor meinem Psycholo
 
 Die Idee war, in einer Hypnosesitzung ein Signal der App als Anker mit einem gewünschten Zustand zu verknüpfen, etwa mit Konzentration. Später sollte dasselbe Signal helfen, den Zustand im Alltag durch Autosuggestion wieder aufzurufen.
 
-Bei den meisten Personen, mit denen ich das damals ausprobierte, beobachtete ich einen gewissen Effekt. Besonders ausgeprägt war er meiner Erinnerung nach bei wenigen Menschen, die ich als sehr suggestibel einschätzte. Diese Gruppe machte nach meiner groben Schätzung weniger als zehn Prozent der Personen aus, mit denen ich es ausprobierte.
+Bei meinen damaligen Tests hatte ich den Eindruck, dass das App-Signal grundsätzlich als Anker funktionieren konnte. Für die meisten war der Effekt gemessen am Aufwand einer Hypnosesitzung und der anschließenden App-Nutzung eher gering. Vielversprechend fand ich den Ansatz bei den wenigen Personen, die besonders stark auf hypnotische Suggestionen reagierten. Bei ihnen fiel der beobachtete Effekt deutlich größer aus.
 
 Die dafür notwendigen Technologien habe ich mir anhand des Projekts selbst erarbeitet. Besonders spannend war für mich, die Android-Anwendung mit dem Server kommunizieren zu lassen und bereits freigeschaltete Module auch offline verfügbar zu machen.
 
