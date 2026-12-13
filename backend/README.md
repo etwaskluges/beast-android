@@ -1,9 +1,9 @@
-# Historisches Beast-Backend
+# Archived Beast backend
 
-Dieser Ordner dokumentiert den jüngsten erhaltenen PHP-Stand. Er zeigt, wie die App Registrierung, Level-Freigaben, Versionsmeldungen und Uploads angebunden hatte. Jeder PHP-Einstieg lädt `db_config.php`, die HTTP-Aufrufe abweist. Die PHP-Dateien enthalten alte MySQL-Aufrufe und setzen Tabellen voraus, deren vollständiges Schema im Archivbestand fehlt.
+This directory contains the latest surviving PHP snapshot. It shows how the app handled registration, level unlocks, version reports, and uploads. Each PHP entry point loads `db_config.php`, which rejects HTTP requests. The scripts use legacy MySQL functions and expect tables whose full schema is missing from the archive.
 
-## Konfiguration
+## Configuration
 
-[.env.example](.env.example) listet die vier vom Prozess benötigten Variablen. Sie werden über `getenv()` gelesen. Wer die Verbindungskonfiguration lokal untersucht, setzt die Variablen in der Shell oder über das eigene Werkzeug zum Laden einer `.env`-Datei. Die Anwendung lädt diese Datei nicht selbst. Die Konfiguration meldet fehlende oder leere Variablen anhand ihrer Namen.
+[.env.example](.env.example) lists the four environment variables read by the process through `getenv()`. To inspect the connection configuration locally, set these variables in your shell or use your own tool to load an `.env` file. The application does not load that file automatically. The configuration reports missing or empty variables by name.
 
-Die Zugangsdaten lagen im Original an mehreren Stellen, unter anderem in der Registrierung, der Versionsmeldung und der Admin-Abfrage. Diese Verbindungen nutzen jetzt dieselbe Konfiguration. Die historischen Gerätekennungen und der daran gekoppelte Beispiel-Eintrag für das Punktesystem sind entfernt.
+The original code had credentials in several places, including registration, version reporting, and the admin query. Those connections now share the same configuration. The historical device identifiers and the sample points record associated with them were removed.
