@@ -6,7 +6,11 @@
 
 ## Hintergrund
 
-Beast ist eines meiner frühen Softwareprojekte. Ich habe es vor meinem Psychologiestudium und vor dem Aufkommen generativer KI eigenständig entwickelt. Damals wollte ich mein Interesse an Hypnose und Autosuggestion mit der Entwicklung einer mobilen Anwendung verbinden. Aus der Idee entstand eine Android-App mit einem eigenen PHP-Backend.
+Beast ist eines meiner frühen Softwareprojekte. Ich habe es vor meinem Psychologiestudium und vor dem Aufkommen generativer KI eigenständig entwickelt.
+
+Die Idee war, in einer Hypnosesitzung ein Signal der App als Anker mit einem gewünschten Zustand zu verknüpfen, etwa mit Konzentration. Später sollte dasselbe Signal helfen, den Zustand im Alltag durch Autosuggestion wieder aufzurufen.
+
+Bei den meisten Personen, mit denen ich das damals ausprobierte, beobachtete ich einen gewissen Effekt. Besonders ausgeprägt war er meiner Erinnerung nach bei wenigen Menschen, die ich als sehr suggestibel einschätzte. Diese Gruppe machte nach meiner groben Schätzung weniger als zehn Prozent der Personen aus, mit denen ich es ausprobierte.
 
 Die dafür notwendigen Technologien habe ich mir anhand des Projekts selbst erarbeitet. Besonders spannend war für mich, die Android-Anwendung mit dem Server kommunizieren zu lassen und bereits freigeschaltete Module auch offline verfügbar zu machen.
 
