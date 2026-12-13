@@ -1,0 +1,89 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:id="@+id/lvl1"
+    tools:context="com.fcrasher.beast.Lvl1Activity">
+
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+        android:background="#45A085"
+        android:id="@+id/relativeLayout">
+
+        <Spinner
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/spinner"
+            android:spinnerMode="dropdown"
+            android:background="@null"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/spinner_background_ab_green"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginBottom="-6dp"
+            android:layout_marginRight="-5dp"/>
+    </RelativeLayout>
+    <ProgressBar
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressBar"
+        android:max="100"
+        android:layout_marginTop="-8dp"
+        android:layout_below="@+id/relativeLayout"
+/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tw_min"
+        android:text="1 Minute"
+        android:layout_gravity="right|bottom"
+        android:gravity="right"
+        android:textSize="30sp"
+        android:textColor="#00796A"
+        android:layout_above="@+id/go"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true" />
+
+    <Button android:id="@+id/go"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Los Geht es!!!"
+        android:textStyle="bold|normal|italic"
+        android:textSize="25sp"
+        android:onClick="click_go"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"/>
+
+    <SeekBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/seekBar"
+        android:max="60"
+        android:paddingTop="20dp"
+        android:indeterminate="false"
+        android:layout_above="@+id/tw_min"
+        android:layout_alignRight="@+id/tw_min"
+        android:layout_alignEnd="@+id/tw_min" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:text="Beschreibung:"
+        android:gravity="left"
+        android:autoText="true"
+        android:elegantTextHeight="true"
+        android:id="@+id/beschreibung"
+        android:textColor="#ff000000"
+        android:layout_below="@+id/progressBar"
+        android:layout_margin="15dp"/>
+
+
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.fcrasher.beast.einstellungenActivity"
+    >
+    <item android:icon="@drawable/ic_home_white_24dp" android:id="@+id/action_home" android:title="@string/action_example"
+        app:showAsAction="withText|ifRoom"></item>
+    <item android:icon="@android:drawable/ic_menu_revert" android:id="@+id/action_example" android:title="@string/action_example2"
+        app:showAsAction="withText|ifRoom"/>
+</menu>

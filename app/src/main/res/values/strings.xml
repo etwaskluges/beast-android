@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Beast</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string name="action_example">Home</string>
+    <string name="action_example2">Zurück</string>
+
+    <string name="action_settings">Einstellungen</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="title_activity_einstellungen">einstellungenActivity</string>
+
+    <string name="hello">Hey,was geht?</string>
+
+
+    <string name="layout_home">Home und so</string>
+    <string name="layout_training">Termine?!</string>
+    <string name="layout_lernen">Wähle ein Modul der historischen Offline-Demo.</string>
+    <string name="layout_lernen_notlog">Registriere dein Handy erst</string>
+    <string name="layout_info">Beast ist ein historischer Prototyp für Hypnose und Autosuggestion.</string>
+    <string name="title_activity_hypnose">Hypnose</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="title_activity_info">Info</string>
+
+<!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_lvl1">Module</string>
+    <string name="title_activity_lvl2">Profil 1</string>
+    <string name="title_activity_lvl3">Profil 2</string>
+    <string name="title_activity_lvl4">Profil 3</string>
+
+    <string name="title_activity_counter3">Counter 3</string>
+    <string name="title_activity_shared_preference_manager">SharedPreferenceManager</string>
+    <string name="title_activity_timer">TimerActivity</string>
+    <string name="title_activity_admin">Admin</string>
+    <string name="title_activity_ping">Ping</string>
+    <string name="title_activity_versio">VersioActivity</string>
+    <string name="title_activity_upload">uploadActivity</string>
+    <string name="title_activity_special">Special</string>
+    <string name="title_activity_parser_modul">Parser Modul V1.2</string>
+    <string name="title_activity_verbunden">Verbunden</string>
+    <string name="title_activity_check">check</string>
+
+
+    <string-array name="sections">
+        <item>Home</item>
+        <item>Termine</item>
+        <item>Hypnose</item>
+        <item>Info</item>
+        <item>Update</item>
+    </string-array>
+    <string-array name="sections_icons">
+        <item>@drawable/ic_home_white_24dp</item>
+        <item>@drawable/ic_event_white_24dp</item>
+        <item>@drawable/ic_hypno</item>
+        <item>@drawable/ic_info_outline_white_24dp</item>
+        <item>@drawable/ic_get_app_white_24dp</item>
+    </string-array>
+
+    <string name="title_section1">Home</string>
+    <string name="title_section2">Termine</string>
+    <string name="title_section3">Hypnose</string>
+    <string name="title_section4">Info</string>
+    <string name="title_section5">Update</string>
+    <string name="title_activity_connector">connector</string>
+    <string name="title_activity_feedback">Feedback</string>
+    <string name="title_activity_rating">rating</string>
+
+
+    <string name="demo_start">Offline-Demo öffnen</string>
+    <string name="demo_module_title">Hypnose · Offline-Demo</string>
+    <string name="demo_server_unavailable">In der Offline-Demo deaktiviert.</string>
+    <string name="demo_training">Termine und Aktuelles waren ursprünglich mit dem Server verbunden.</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="title_activity_login">Login</string>
+
+    <!-- Strings related to login -->
+    <string name="prompt_imei">IMEI</string>
+    <string name="prompt_user">Username </string>
+    <string name="action_sign_in">Registriere mein Gerät</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="error_invalid_password">This password is too short</string>
+    <string name="error_incorrect_password">This password is incorrect</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="info"><![CDATA[<b>Registriere dein Handy</b> <br> <p>Dein Account wird für immer mit deinem Handy verbunden.   Du kannst pro Handy nur ein Account haben.   Diesen Account kannst du dann auch nur auf diesem Handy benutzen.</p>]]></string>
+</resources>

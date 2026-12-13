@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.fcrasher.beast"
+    android:versionName="1.6" >
+
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme" >
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".einstellungenActivity"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_einstellungen"
+            android:screenOrientation="portrait" >
+        </activity>
+
+
+        <activity
+            android:name=".LoginActivity"
+            android:enabled="false"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_login"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".Hypnose"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_hypnose"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".InfoActivity"
+            android:enabled="false"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_info"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".Lvl1Activity"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_lvl1"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".Profil1"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_lvl2"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".Lvl3Activity"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_lvl3"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".Lvl4Activity"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_lvl4"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".Counter3Activity"
+            android:configChanges="orientation"
+            android:label="@string/title_activity_counter3"
+            android:screenOrientation="portrait" >
+        </activity>
+        <activity
+            android:name=".Admin"
+            android:enabled="false"
+            android:label="@string/title_activity_admin" >
+        </activity>
+        <activity
+            android:name=".Ping"
+            android:label="@string/title_activity_ping" >
+        </activity>
+        <activity
+            android:name=".Versio"
+            android:enabled="false"
+            android:label="@string/title_activity_versio" >
+        </activity>
+        <activity
+            android:name=".SpecialActivity"
+            android:label="@string/title_activity_special" >
+        </activity>
+        <activity
+            android:name=".Parser_modul"
+            android:label="@string/title_activity_parser_modul" >
+        </activity>
+        <activity
+            android:name=".Verbunden"
+            android:label="@string/title_activity_verbunden" >
+        </activity>
+        <activity
+            android:name=".check"
+            android:label="@string/title_activity_check" >
+        </activity>
+        <activity
+            android:name=".feedbackActivity"
+            android:label="@string/title_activity_feedback" >
+        </activity>
+        <activity
+            android:name=".rating"
+            android:label="@string/title_activity_rating" >
+        </activity>
+    </application>
+
+</manifest>

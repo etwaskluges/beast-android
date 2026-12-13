@@ -1,0 +1,56 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    tools:context="com.fcrasher.beast.SplashActivity">
+
+    <ProgressBar
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/pgr"
+        android:layout_centerVertical="true"
+        android:layout_centerHorizontal="true"
+        android:minWidth="300dp"
+        android:minHeight="40dp"/>
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:text="@string/hello"
+        android:shadowColor="#ff000000"
+        android:textColor="#ff595959"
+        android:elegantTextHeight="false"
+        android:gravity="center_horizontal"
+        android:textStyle="italic"
+        android:id="@+id/textView3"
+        android:layout_alignParentStart="true"
+        android:layout_above="@+id/versionCode"
+        android:layout_alignParentLeft="true" />
+    <TextView
+        android:id="@+id/versionCode"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:elegantTextHeight="false"
+        android:gravity="center_horizontal"
+        android:textStyle="italic"
+        android:layout_above="@+id/pgr"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginBottom="93dp"
+        android:shadowColor="#ff000000"
+        android:textColor="#ff595959"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/internet"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="122dp"
+        android:textColor="#ffff0100" />
+
+</RelativeLayout>

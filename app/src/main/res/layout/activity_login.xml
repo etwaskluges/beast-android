@@ -1,0 +1,93 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:gravity="center_horizontal"
+    android:orientation="vertical" android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context="com.fcrasher.beast.LoginActivity">
+
+    <!-- Login progress -->
+    <ProgressBar android:id="@+id/login_progress" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:maxHeight="14dp"
+        android:layout_below="@+id/user"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true"
+        android:visibility="invisible" />
+
+    <AutoCompleteTextView android:id="@+id/imei" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="@string/prompt_imei"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:layout_marginTop="186dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true"
+        android:editable="false"
+        android:clickable="false"
+        android:textColor="#000000"/>
+
+    <EditText android:id="@+id/user" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="@string/prompt_user"
+        android:imeActionId="@+id/login"
+        android:imeActionLabel="@string/action_sign_in_short"
+        android:imeOptions="actionUnspecified" android:inputType="none"
+        android:maxLines="1" android:singleLine="true"
+        android:layout_below="@+id/imei"
+        android:layout_alignParentRight="true"
+        android:textColor="#000000"
+        android:textColorHint="#000000"/>
+
+    <Button android:id="@+id/email_sign_in_button" style="?android:textAppearanceSmall"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/action_sign_in"
+        android:textStyle="bold"
+        android:layout_below="@+id/user"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="47dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:text="Phone-Id"
+        android:id="@+id/textView2"
+        android:paddingBottom="7dp"
+        android:layout_above="@+id/user"
+        android:layout_alignRight="@+id/imei"
+        android:layout_alignEnd="@+id/imei"
+        android:layout_marginRight="15dp"
+        android:layout_marginEnd="19dp"
+        android:textColor="#000000"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/info"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_horizontal"
+        android:textColor="#000000"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:text="Keine Internetverbindung..."
+        android:id="@+id/no_internet"
+        android:layout_alignBottom="@+id/email_sign_in_button"
+        android:layout_centerHorizontal="true"
+        android:textStyle="bold"
+        android:textColor="#ffff000a"
+        android:visibility="invisible" />
+
+</RelativeLayout>
+
+
+
