@@ -7,3 +7,5 @@
 - Die ursprünglichen Minion-Pro-Schriftdateien sind in dieser Quellkopie ausgelassen.
 
 Der [Apache-2.0-Lizenztext](LICENSE-APACHE-2.0.txt) gilt für die entsprechend gekennzeichneten Drittkomponenten.
+
+Die App-Grafiken sind für die Veröffentlichung in diesem Repository freigegeben.

@@ -34,6 +34,8 @@ Die native App verwendet Java und Android-XML. `MainActivity` und der Navigation
 
 Das PHP/MySQL-Backend verwaltete Registrierung, Nutzerstufen und Versionsmeldungen. Eine Admin-Ansicht im Android-Client zeigte Nutzer und ihre Stufe und konnte die Stufe über eine PHP-Schnittstelle ändern.
 
+Aus Spaß an der Technik wollte ich auch ausprobieren, wie sich eine App selbst mit Updates versorgen kann. Weil Beast für die Verteilung außerhalb des Google Play Stores gedacht war, habe ich den CWAC Updater eingebunden. Beim Start konnte die App nach einer neuen Version suchen, die APK herunterladen und die Installation anstoßen.
+
 Für die Offline-Nutzung leitete die App aus einem Teil der Gerätekennung und einem stufenabhängigen Faktor einen lokalen Freischaltwert ab. Fiel die Serverabfrage aus, konnte die App anhand des gespeicherten Werts die zuvor freigeschaltete Stufe wiedererkennen. Das war eine einfache Kodierung für den Prototyp. Für eine belastbare Autorisierung müsste die Freigabe serverseitig abgesichert sein.
 
 ```mermaid
